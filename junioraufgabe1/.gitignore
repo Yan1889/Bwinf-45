@@ -1,0 +1,7 @@
+/target
+.vscode
+*.svg
+main
+tt
+*.dSYM
+.DS_Store
